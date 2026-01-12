@@ -1,2 +1,2 @@
-# JavaPracticeProject1
+# Basic Html
 basic project 
